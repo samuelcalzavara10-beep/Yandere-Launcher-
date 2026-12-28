@@ -1,0 +1,11 @@
+[
+  {
+    "id": "posemod",
+    "name": "PoseMod",
+    "description": "null",
+    "version": "1.0",
+    "type": "addon",
+    "downloadUrl": "https://github.com/seu-usuario/seu-repo/releases/download/v1.0/PoseMod.zip",
+    "author": "null"
+  }
+]
